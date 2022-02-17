@@ -35,7 +35,27 @@
 5. Save to update the labels.
 6. Next, proceed to labelling all the desired data by selecting ***Start Labelling*** at the top of the page.
 
-![image](https://user-images.githubusercontent.com/99409981/154389589-56c95f54-6547-49e4-ab70-f2cbe48091cc.png)
+![image](https://user-images.githubusercontent.com/99409981/154389740-3fdd9485-e294-4ca3-9b36-dae98bb63169.png)
+
+### Training
+1. After dataset labelling, proceed to train a model.
+2. Create a training session and select a pre-trained model or user-trained model.
+
+![image](https://user-images.githubusercontent.com/99409981/154390705-d8c19955-04c0-4c12-a621-b4308d8aead1.png)
+
+3. Once a model is selected, configure the training session by adjusting parameters such as epochs, optimizer, batch size, augmentations and etc.
+4. Start the training and wait for it to finish.
+5. Adjust the parameters and continue to training if necessary. ***(Beware: Be sure to allow at least one training to complete to allow the app to save the model for continue training)***
+
+### Deployment
+1. Select the desired model to deploy.
+2. Select the desired media for deployment. (e.g. image, video, mqtt)
+3. If necessary, it is also possible to upload a well train model in this section using the options at the sidebar. 
+
+![image](https://user-images.githubusercontent.com/99409981/154391554-7c2e98f7-ebe6-4dde-9e6d-c4ab8194e91c.png)
+
+
+
 
 
 
